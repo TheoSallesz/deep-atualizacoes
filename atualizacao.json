@@ -1,12 +1,12 @@
 {
-  "versao": "1.5.15",
+  "versao": "1.5.18",
   "resumo": [
-    "O Deep agora pensa como diretor: planeja as cenas, a direção de arte e a câmera antes de criar",
-    "Animações profissionais por padrão (antecipação, overshoot, overlap) e câmera só com intenção",
-    "Pede as imagens reais certas (produtos, móveis, logo) em vez de desenhar tudo com formas",
-    "Paletas coerentes e legíveis, fontes do seu computador e textos bem enquadrados"
+    "Animações mais suaves e naturais em tudo, com quique e efeito elástico de verdade",
+    "Vídeos de referência reproduzidos com o mesmo movimento (tempo, curvas e rebotes)",
+    "Personagens, animais e criaturas com formas orgânicas e um visual diferente a cada pedido",
+    "Botão de idioma (português, inglês e espanhol) e um guia completo para iniciantes no /ajuda"
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.15.zxp",
-  "sha256": "5c2d4005205807be4b30b4b43fed4c243b851cfbc9795264b38765869c45774e",
-  "publicado_em": "2026-11-28T15:55:56.183Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.18.zxp",
+  "sha256": "7523c8542cf59c28a27ce2abec501c22426831f43fd171cd6d069e53bca712b1",
+  "publicado_em": "2026-12-03T20:05:02.083Z"
 }
