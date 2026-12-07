@@ -1,12 +1,9 @@
 {
-  "versao": "1.5.18",
+  "versao": "1.5.19",
   "resumo": [
-    "Animações mais suaves e naturais em tudo, com quique e efeito elástico de verdade",
-    "Vídeos de referência reproduzidos com o mesmo movimento (tempo, curvas e rebotes)",
-    "Personagens, animais e criaturas com formas orgânicas e um visual diferente a cada pedido",
-    "Botão de idioma (português, inglês e espanhol) e um guia completo para iniciantes no /ajuda"
+    "Corrigido: a licença não pede mais para ativar de novo depois de trocar de Wi-Fi, usar VPN ou religar o computador"
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.18.zxp",
-  "sha256": "7523c8542cf59c28a27ce2abec501c22426831f43fd171cd6d069e53bca712b1",
-  "publicado_em": "2026-12-03T20:05:02.083Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.19.zxp",
+  "sha256": "0a874db6abbf870776d808a68cd062328342ed02d84984dc21eefbabdf85b9f6",
+  "publicado_em": "2026-12-07T19:14:16.453Z"
 }
