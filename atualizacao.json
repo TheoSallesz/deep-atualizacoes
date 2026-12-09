@@ -1,9 +1,11 @@
 {
-  "versao": "1.5.19",
+  "versao": "1.5.20",
   "resumo": [
-    "Corrigido: a licença não pede mais para ativar de novo depois de trocar de Wi-Fi, usar VPN ou religar o computador"
+    "AULAS DISPONÍVEIS!",
+    "Agora a Deepframe conta com uma área de aprendizado com tutoriais práticos para você aproveitar ainda mais a ferramenta.",
+    "Acesse sua área de membros na Kiwify e confira!"
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.19.zxp",
-  "sha256": "0a874db6abbf870776d808a68cd062328342ed02d84984dc21eefbabdf85b9f6",
-  "publicado_em": "2026-12-07T19:14:16.453Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.20.zxp",
+  "sha256": "9522db3d0711858c290f05a383fb56d22c1342b6c57246078455e738b771c25e",
+  "publicado_em": "2026-12-09T09:39:18.228Z"
 }
