@@ -1,11 +1,12 @@
 {
-  "versao": "1.5.20",
+  "versao": "1.5.22",
   "resumo": [
-    "AULAS DISPONÍVEIS!",
-    "Agora a Deepframe conta com uma área de aprendizado com tutoriais práticos para você aproveitar ainda mais a ferramenta.",
-    "Acesse sua área de membros na Kiwify e confira!"
+    "Visual novo: preto e branco com detalhes em verde-limão.",
+    "Legendas e textos com animações mais bem pensadas, sem movimentos genéricos.",
+    "Ao refazer algo, o Deep apaga a versão antiga em vez de só esconder.",
+    "Menos créditos gastos em legendas e em pedidos com áudio."
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.20.zxp",
-  "sha256": "9522db3d0711858c290f05a383fb56d22c1342b6c57246078455e738b771c25e",
-  "publicado_em": "2026-12-09T09:39:18.228Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.22.zxp",
+  "sha256": "7181d6b267b3b9298b3b9dd690aea101d91aeb3fc7e9a675e1d6dd4c4ae12bfe",
+  "publicado_em": "2026-12-16T19:07:17.170Z"
 }
