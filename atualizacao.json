@@ -1,10 +1,9 @@
 {
-  "versao": "1.5.32",
+  "versao": "1.5.33",
   "resumo": [
-    "O Deep agora lê vídeos de referência em muito mais formatos: iPhone, CapCut, ProRes, AVI, MKV e outros.",
-    "Se o painel falhar ao ler o vídeo, mesmo no meio, o After Effects assume sozinho."
+    "Melhorias e correções"
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.32.zxp",
-  "sha256": "398db5ee34f462622338cda09e68325fa9875e291b1eee5fee5335ac3a5b978f",
-  "publicado_em": "2026-12-28T16:11:10.053Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.33.zxp",
+  "sha256": "df3918750c36c207a5b264d8b373e613d4ef8a197e2e9f239f78db6d34da00cd",
+  "publicado_em": "2026-12-28T21:34:04.145Z"
 }
