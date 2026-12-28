@@ -1,12 +1,12 @@
 {
-  "versao": "1.5.28",
+  "versao": "1.5.30",
   "resumo": [
-    "Veja o Deep trabalhando ao vivo: ele cria, anima e ajusta tudo na sua frente.",
-    "Visual novo: painel mais limpo e Configurações em abas, sempre no centro.",
-    "Novos modelos: Sonnet 5.6 e Opus 5.6.",
-    "Login, licença e instalação no Windows mais simples, com avisos claros se algo falhar."
+    "Arraste a foto ou o vídeo de referência direto para dentro do painel.",
+    "Vídeos de referência agora podem ter até 1 minuto.",
+    "Corrigido no Mac: agora dá para escolher vídeos e fotos JPG no clipe.",
+    "Se o vídeo não puder ser lido, o Deep explica como converter."
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.28.zxp",
-  "sha256": "4d34ced7a3962b7eebe6c95b9a680481b2f0234f0a48e78586fb272a44f13388",
-  "publicado_em": "2026-12-23T16:35:48.320Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.30.zxp",
+  "sha256": "dbafec6b075d3e45fedb2db7e5c9bf4d95ea6aac2d8e02b95d89fd05713cccfa",
+  "publicado_em": "2026-12-28T15:31:44.167Z"
 }
