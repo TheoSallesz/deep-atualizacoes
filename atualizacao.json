@@ -1,12 +1,10 @@
 {
-  "versao": "1.5.30",
+  "versao": "1.5.32",
   "resumo": [
-    "Arraste a foto ou o vídeo de referência direto para dentro do painel.",
-    "Vídeos de referência agora podem ter até 1 minuto.",
-    "Corrigido no Mac: agora dá para escolher vídeos e fotos JPG no clipe.",
-    "Se o vídeo não puder ser lido, o Deep explica como converter."
+    "O Deep agora lê vídeos de referência em muito mais formatos: iPhone, CapCut, ProRes, AVI, MKV e outros.",
+    "Se o painel falhar ao ler o vídeo, mesmo no meio, o After Effects assume sozinho."
   ],
-  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.30.zxp",
-  "sha256": "dbafec6b075d3e45fedb2db7e5c9bf4d95ea6aac2d8e02b95d89fd05713cccfa",
-  "publicado_em": "2026-12-28T15:31:44.167Z"
+  "url": "https://raw.githubusercontent.com/TheoSallesz/deep-atualizacoes/main/versoes/Deepframe-1.5.32.zxp",
+  "sha256": "398db5ee34f462622338cda09e68325fa9875e291b1eee5fee5335ac3a5b978f",
+  "publicado_em": "2026-12-28T16:11:10.053Z"
 }
